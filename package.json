@@ -1,0 +1,58 @@
+{
+  "name": "@react-native-app-build",
+  "version": "1.0.0",
+  "description": "Professional CLI tools for scaffolding React Native (Expo) projects, components, features, screens, and hooks with TypeScript support",
+  "main": "lib/index.js",
+  "bin": {
+    "create-react-project": "./bin/create-react-project.sh",
+    "create-feature": "./bin/create-feature.bash",
+    "create-component": "./bin/create-component.bash",
+    "create-screen": "./bin/create-screen.bash",
+    "create-hook": "./bin/create-hook.bash",
+    "create-readme": "./bin/create-readme.bash",
+    "add-detail-comment": "./lib/add-detail-comment.js"
+  },
+  "scripts": {
+    "install-global": "npm link",
+    "uninstall-global": "npm unlink",
+    "test": "echo \"No tests yet\" && exit 0",
+    "prepublishOnly": "chmod +x bin/*.bash bin/*.sh"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "cli",
+    "scaffold",
+    "generator",
+    "typescript",
+    "component",
+    "feature",
+    "screen",
+    "hook",
+    "template",
+    "boilerplate"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Argivist/DevToolsRepository.git",
+    "directory": "react-app-dev-tool"
+  },
+  "bugs": {
+    "url": "https://github.com/Argivist/DevToolsRepository/issues"
+  },
+  "homepage": "https://github.com/Argivist/DevToolsRepository/tree/react-app-dev-tool#readme",
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "preferGlobal": true,
+  "files": [
+    "bin/",
+    "lib/",
+    "templates/",
+    "README.md",
+    "LICENSE"
+  ]
+}

@@ -1,0 +1,36 @@
+# Development files
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+.idea/
+.vscode/
+.git/
+
+# Test files
+test/
+tests/
+__tests__/
+*.test.js
+*.test.ts
+*.spec.js
+*.spec.ts
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# Documentation drafts
+docs/
+Doc/
+archive/
+
+# Old structure
+tools/
+"template files"/
+
+# Installation scripts (not needed after install)
+Install-Tools.ps1
+install-tools.sh
